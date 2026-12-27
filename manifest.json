@@ -3,11 +3,11 @@
   "platforms": {
     "android": {
       "version": "0.1",
-      "build": "77",
-      "sha256": "197b8388acc2e197671be149a6706ef4870451eb28adf61e1a22b0c391e1cec4",
-      "size": 284351690,
-      "url": "https://github.com/joylibingyao/maoni-download/releases/download/android-v0.1-build77/maoni-android-v0.1-build77.apk",
-      "publishedAt": "2026-12-27T16:02:40.779Z"
+      "build": "78",
+      "sha256": "4fc5f4febb1f37f06d1bef20061ec2aaa2c2a98a1c407e9e9bdc38df3683b815",
+      "size": 285397060,
+      "url": "https://github.com/joylibingyao/maoni-download/releases/download/android-v0.1-build78/maoni-android-v0.1-build78.apk",
+      "publishedAt": "2026-12-27T18:08:32.793Z"
     },
     "mac-arm64": {
       "version": "0.1.4",
