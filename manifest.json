@@ -11,11 +11,11 @@
     },
     "mac-arm64": {
       "version": "0.1.4",
-      "build": "20261026124034",
-      "sha256": "52ba5307c3475548eef93b097f8849ebe8db7fae872ec12352f961572cd3d2b3",
-      "size": 236160499,
-      "url": "https://github.com/joylibingyao/maoni-download/releases/download/mac-arm64-v0.1.4-build20261026124034/maoni-mac-arm64-v0.1.4-build20261026124034.zip",
-      "publishedAt": "2026-10-26T12:50:52.616Z"
+      "build": "20261230045651",
+      "sha256": "eec9322d28f734b3b034e71fac6d3ee548c7417a71716e4a42e763f9a145aa11",
+      "size": 242015132,
+      "url": "https://github.com/joylibingyao/maoni-download/releases/download/mac-arm64-v0.1.4-build20261230045651/maoni-mac-arm64-v0.1.4-build20261230045651.zip",
+      "publishedAt": "2026-12-30T05:09:07.382Z"
     },
     "windows-x64": {
       "version": "0.1.4",
